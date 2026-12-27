@@ -260,7 +260,7 @@ def render_stats_svg(
         row_groups.append(
             f'  <g transform="translate(25, {y_offset})">\n'
             f"    {icon_tag}\n"
-            f'    <text class="stat bold" x="25" y="12.5">{escape(row.label)}:</text>\n'
+            f'    <text class="stat bold" x="25" y="12.5">{escape(row.label)}</text>\n'
             f'    <text class="stat bold" x="205" y="12.5">{escape(row.value)}</text>\n'
             "  </g>",
         )

@@ -100,9 +100,9 @@ class GenerateStatsSvgTests(unittest.TestCase):
             svg,
         )
         self.assertIn('class="header">GitHub Stats (this year)</text>', svg)
-        self.assertIn(">Contributions:</text>", svg)
+        self.assertIn(">Contributions</text>", svg)
         self.assertIn("2,340", svg)
-        self.assertIn(">Commits:</text>", svg)
+        self.assertIn(">Commits</text>", svg)
         self.assertIn("801", svg)
         self.assertIn("220", svg)
         self.assertIn("66", svg)
