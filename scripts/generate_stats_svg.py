@@ -237,12 +237,12 @@ def render_stats_svg(
     rows = (
         StatRow(
             "contributions",
-            "Total Contributions",
+            "Contributions",
             format_count(stats.contributions),
         ),
-        StatRow("commits", "Total Commits", format_count(stats.commits)),
-        StatRow("prs", "Total PRs", format_count(stats.prs)),
-        StatRow("issues", "Total Issues", format_count(stats.issues)),
+        StatRow("commits", "Commits", format_count(stats.commits)),
+        StatRow("prs", "PRs", format_count(stats.prs)),
+        StatRow("issues", "Issues", format_count(stats.issues)),
         StatRow("reviews", "PR Reviews", format_count(stats.reviews)),
     )
 
